@@ -1,16 +1,22 @@
-## Hi there 👋
+Halo, saya Rizqi Rancordas Wijaya 👋
 
-<!--
-**reys66223-art/reys66223-art** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Saya adalah seorang pelajar di SMK Negeri 2 Ogan Komering Ulu (OKU), Sumatera Selatan, yang memiliki minat besar dalam pengembangan web (Web Development) dan kecerdasan buatan (AI). Di dunia pemrograman, saya juga dikenal dengan nama Electric-Blue.
 
-Here are some ideas to get you started:
+🚀 Proyek Unggulan
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Berikut adalah beberapa proyek yang telah saya kembangkan di GitHub:
+• CodeGuide AI Exam App (codeguide-ai-exam-app) – Aplikasi ujian berbasis kecerdasan buatan yang dibangun menggunakan TypeScript.
+• CodeGuide Exam Portal (codeguide-exam-portal) – Portal sistem ujian berbasis web.
+• School Website (Scholl-website) – Pengembangan situs web informasi untuk sekolah.
+• Web Portofolio (portofolio & magic-portfolio) – Kumpulan situs web portofolio pribadi untuk menampilkan karya dan proyek pemrograman.
+
+🛠️ Teknologi & Bahasa Pemrograman
+
+• Bahasa: TypeScript, JavaScript, HTML, CSS
+• Pembelajaran & Sertifikasi: Aktif belajar dan menyelesaikan kelas pemrograman di Codepolitan (Algoritma dan Pemrograman Dasar).
+
+🌐 Terhubung dengan Saya
+
+• Instagram: @rizqioffc__
+• Codepolitan: Profil Codepolitan (electric)
+• GitHub: reys66223-art
